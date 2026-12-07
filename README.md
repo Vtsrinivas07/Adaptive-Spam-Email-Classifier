@@ -71,16 +71,6 @@ pytest -v
 
 ---
 
-## Contributors
-
-* **Tirumala Srinivas Vuriti** (`AP22110010992`) — Data preprocessing pipeline (text cleaning, TF-IDF vectorization, binary vector creation, train-test splits)
-* **Hema Swaroop Andra** (`AP22110011030`) — ART1 clustering implementation & vigilance parameter tuning
-* **Aniketh Dilip** (`AP22110011031`) — Hebbian learning module & co-occurrence weight computation
-* **Umesh Chandra Kotta** (`AP22110010681`) — End-to-end prediction pipeline & integration testing
-* **Vedesh Chowdary Pathapati** (`AP22110010820`) — MLP classifier design, optimization & evaluation metrics
-
----
-
 ## License
 
 Licensed under the [MIT License](LICENSE).
